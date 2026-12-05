@@ -7,3 +7,4 @@ out/
 *.class
 *.jar
 .DS_Store
+target/

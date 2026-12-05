@@ -10,6 +10,7 @@ public final class TestSuite {
         values();
         expressions();
         errors();
+        CliTests.run();
         System.out.println("PASS: " + count);
     }
 
