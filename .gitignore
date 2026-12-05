@@ -1,0 +1,9 @@
+.deps/
+build/
+output/
+out/
+.idea/
+*.iml
+*.class
+*.jar
+.DS_Store
