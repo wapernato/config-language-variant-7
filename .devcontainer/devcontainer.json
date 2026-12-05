@@ -1,0 +1,5 @@
+{
+  "name": "Variant 7: ANTLR configuration translator",
+  "image": "mcr.microsoft.com/devcontainers/java:17-bookworm",
+  "postCreateCommand": "sh scripts/test.sh"
+}

@@ -11,6 +11,7 @@ public final class TestSuite {
         expressions();
         errors();
         CliTests.run();
+        ExampleTests.run();
         System.out.println("PASS: " + count);
     }
 
